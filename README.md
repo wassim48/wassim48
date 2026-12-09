@@ -19,7 +19,7 @@ Building secure, maintainable web applications with a strong focus on backend en
 
 I'm a **Software Engineer specialized in Java, Spring Boot and React**, graduated in Computer Engineering in 2026.
 
-During my 6-month final-year internship at **SIN-ONE in Rabat**, I contributed to **Polysco**, an academic management platform. My main contribution focused on its **Identity & Access Management (IAM)** module: secure authentication, user lifecycle management, role-based authorization, React administration interfaces and integration with a microservices environment.
+During my final-year internship at **SIN-ONE in Rabat**, I contributed to **Polysco**, an academic management platform. My main contribution focused on its **Identity & Access Management (IAM)** module: secure authentication, user lifecycle management, role-based authorization, React administration interfaces and integration with a microservices environment.
 
 I particularly enjoy backend challenges involving **application architecture, security, relational data, transactions and automated testing**.
 
@@ -61,30 +61,24 @@ I particularly enjoy backend challenges involving **application architecture, se
 
 ## Featured projects
 
-### 🚀 [FlowTrack](https://github.com/wassim48/flowtrack) — Project & Issue Management Platform
+### [FlowTrack](https://github.com/wassim48/flowtrack) — Collaborative issue and sprint tracker
 
-**Java 21 · Spring Boot 3 · Spring Security · Keycloak · PostgreSQL · Flyway · Docker · Testcontainers**
+**Java 21 · Spring Boot 4.2 · React / TypeScript · PostgreSQL · Kafka · Redis · Keycloak**
 
-Personal backend engineering project inspired by Jira and built as a **modular monolith**.
+I built FlowTrack as a modular monolith with project permissions, a Kanban board, sprint planning, and live updates. A transactional outbox keeps ticket writes and pending events in one PostgreSQL transaction. Redis caches board reads and PostgreSQL serves them if Redis is unavailable.
 
-Current implementation includes OAuth2/JWT authentication, Keycloak-to-PostgreSQL user synchronization, project membership and authorization, transactional project creation, project-scoped issues, pagination, Flyway migrations, relational constraints and automated integration testing.
+- [Docker demo](https://github.com/wassim48/flowtrack/blob/main/docs/demo.md) — follow Alice and Bob as they assign and move a ticket from separate browser sessions.
+- [Kafka recovery test](https://github.com/wassim48/flowtrack/blob/main/backend/flowtrack-api/src/test/java/com/flowtrack/events/OutboxIntegrationTest.java) — pauses the broker, checks that the ticket still commits, then verifies delivery of the same event IDs and duplicate-safe processing.
+- [GitHub Actions](https://github.com/wassim48/flowtrack/actions) — backend integration tests with Testcontainers, browser tests with Playwright, and container scans.
 
-[**View repository →**](https://github.com/wassim48/flowtrack)
+### Cabs — Backend contribution to a team project
 
----
-
-### 💼 Job & Internship Finder — Academic team project
-
-**Spring Boot · Spring Security · JWT · React · MySQL**
-
-Academic team project exploring a job and internship platform. The GitHub repositories currently contain a **partial implementation**: JWT-based authentication and student profile management on the Spring Boot backend, plus early React interfaces for login, registration and CV/profile data.
-
-> The repositories are currently private while the code is reviewed and cleaned up. Broader functionality from the academic project is not presented here as GitHub-verified implementation.
+Added Spring Boot endpoints for [ratings by practice](https://github.com/wassim48/cabs/commit/9a6b6d4bbf4028083c6394fb32e30f276940b44d) and [account updates and password changes](https://github.com/wassim48/cabs/commit/d2828244403a4ab2c55c7db9c849ade8b90333d1).
 
 ## Professional experience
 
 ### SIN-ONE · Full Stack Java / React — Final-year internship
-**Rabat, Morocco · Feb 2026 – Jul 2026**
+**Rabat, Morocco · Feb 2026 – Jun 2026**
 
 Contributed to **Polysco**, an academic management platform:
 
