@@ -73,7 +73,7 @@ I built FlowTrack as a modular monolith with project permissions, a Kanban board
 
 ### Cabs — Backend contribution to a team project
 
-Added Spring Boot endpoints for [ratings by practice](https://github.com/wassim48/cabs/commit/9a6b6d4bbf4028083c6394fb32e30f276940b44d) and [account updates and password changes](https://github.com/wassim48/cabs/commit/d2828244403a4ab2c55c7db9c849ade8b90333d1).
+Contributed Spring Boot endpoints for ratings by practice, account updates and password changes.
 
 ## Professional experience
 
