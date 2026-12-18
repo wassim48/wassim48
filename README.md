@@ -23,7 +23,7 @@ During my final-year internship at **SIN-ONE in Rabat**, I contributed to **Poly
 
 I particularly enjoy backend challenges involving **application architecture, security, relational data, transactions and automated testing**.
 
-- 🔭 Currently building **FlowTrack**, a Jira-inspired project and issue management platform
+- 🔭 **FlowTrack v1.0.0** — a released project and issue management platform with a prefilled Docker demo
 - 🧩 Interested in **backend architecture, API design and application security**
 - 🧪 Working with **JUnit, Mockito, MockMvc and Testcontainers**
 - 🔐 Experience with **Spring Security, Keycloak, OAuth2/OIDC, JWT and RBAC**
@@ -67,13 +67,42 @@ I particularly enjoy backend challenges involving **application architecture, se
 
 I built FlowTrack as a modular monolith with project permissions, a Kanban board, sprint planning, and live updates. A transactional outbox keeps ticket writes and pending events in one PostgreSQL transaction. Redis caches board reads and PostgreSQL serves them if Redis is unavailable.
 
-- [Docker demo](https://github.com/wassim48/flowtrack/blob/main/docs/demo.md) — follow Alice and Bob as they assign and move a ticket from separate browser sessions.
+- [Release v1.0.0](https://github.com/wassim48/flowtrack/releases/tag/v1.0.0) · [Demo walkthrough](https://github.com/wassim48/flowtrack/blob/main/docs/demo.md#video-walkthrough) — follow Alice and Bob as they assign and move a ticket from separate browser sessions.
 - [Kafka recovery test](https://github.com/wassim48/flowtrack/blob/main/backend/flowtrack-api/src/test/java/com/flowtrack/events/OutboxIntegrationTest.java) — pauses the broker, checks that the ticket still commits, then verifies delivery of the same event IDs and duplicate-safe processing.
 - [GitHub Actions](https://github.com/wassim48/flowtrack/actions) — backend integration tests with Testcontainers, browser tests with Playwright, and container scans.
 
-### Cabs — Backend contribution to a team project
+### Internship & job finder — Intelligent recruitment platform (team PFA, 2025)
 
-Contributed Spring Boot endpoints for ratings by practice, account updates and password changes.
+**Spring Boot · React · PostgreSQL · Python / Flask · Redis**
+
+A web platform connecting candidates and recruiters around job and internship opportunities.
+
+- Candidate and recruiter profiles, offer search, filters, and saved offers.
+- PostgreSQL full-text search and filtering to help candidates find relevant opportunities.
+- Python/Flask recommendation service that ranks offers according to candidate profiles, integrated with the web application.
+- Redis caching of recommendation results to reduce repeated computations.
+
+The project was developed as a team during my engineering studies. The frontend and backend source repositories are private.
+
+### [Cabs](https://github.com/wassim48/cabs) — Backend contribution to a team project
+
+**Java · Spring Boot · Spring Data JPA**
+
+A platform for managing practices and appointments. My backend contributions included ratings by practice, account information updates and password changes. The fork also contains account-endpoint authorization hardening and regression tests.
+
+- [Ratings implementation](https://github.com/wassim48/cabs/commit/9a6b6d4bbf4028083c6394fb32e30f276940b44d)
+- [Account management contribution](https://github.com/wassim48/cabs/commit/d2828244403a4ab2c55c7db9c849ade8b90333d1)
+- [Security and runtime maintenance](https://github.com/wassim48/cabs/commit/7faed7ef036e0cb8da5a890ff5b3fd55795c7b9d)
+
+## Additional repository contributions
+
+The following forks document smaller maintenance and security improvements.
+
+| Repository | Scope of contribution |
+| --- | --- |
+| [CRM application](https://github.com/wassim48/Application-CRM) | Symfony application configuration and dependency maintenance, including externalization of the application key. [Commit](https://github.com/wassim48/Application-CRM/commit/ffcc8fc5b3fbf9da6f0c94339f83995d6003a585) |
+| [Employee management platform](https://github.com/wassim48/Plateforme-de-gestion-des-employ-s) | Java database configuration and sign-in hardening, with updated local setup documentation. [Commit](https://github.com/wassim48/Plateforme-de-gestion-des-employ-s/commit/7f763a341c2aaee2bc31ff0da4c218586e3ee228) |
+| [E-learning platform](https://github.com/wassim48/Plateforme-e-learning) | Java application database configuration and authentication maintenance. [Commit](https://github.com/wassim48/Plateforme-e-learning/commit/a8c40a55bb5596fed8dc640ae8e0458084b7899e) |
 
 ## Professional experience
 
